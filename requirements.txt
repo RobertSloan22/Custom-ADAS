@@ -1,0 +1,13 @@
+# Python dependencies for Custom-ADAS (Jetson Nano)
+#
+# NOTE: The two most important dependencies are NOT pip-installable and must
+# be provided by the Jetson platform:
+#
+#   * jetson-inference / jetson-utils  -> built from source, see:
+#       https://github.com/dusty-nv/jetson-inference
+#   * OpenCV (cv2)                      -> ships with JetPack / L4T
+#
+# Everything below is a normal pip dependency.
+
+Flask>=2.0
+numpy>=1.19
